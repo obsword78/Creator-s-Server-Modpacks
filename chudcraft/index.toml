@@ -11,8 +11,28 @@ hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
 metafile = true
 
 [[files]]
+file = "mods/async.pw.toml"
+hash = "6ce0a2e33e17cad8844b06e3be1669e8b45c2b029efe2de4ed96af2b6a13d57b"
+metafile = true
+
+[[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "1e3df3c319ea1f964ffb4c69dd5691633c514dae9b2d8e1b5d56be206c923558"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "1b69e71b40598ff67a1c2afc5da4ebd02b0caec29a062fa1911b40ae3d868224"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "20ae8988545ab254c96e59c61df18cfd7af58657a8e2badf2d9921af2481912a"
+metafile = true
+
+[[files]]
+file = "mods/configurable-despawn-timer.pw.toml"
+hash = "57739657b4974ce098d604f2f8aed5ddc55be0ef6975f2aab43628de85b751cb"
 metafile = true
 
 [[files]]
@@ -83,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/tt20.pw.toml"
 hash = "75be6187b3f6f38748ca854b1da827853575114ad7464e0196eb301974eecb90"
+metafile = true
+
+[[files]]
+file = "mods/vmp-fabric.pw.toml"
+hash = "d9d97625ca8e65c474f373012b72c02dc6b8bce909d5acc91561bc4e3d0cb705"
 metafile = true
 
 [[files]]
