@@ -71,6 +71,11 @@ hash = "5703b6163c4d57419252536c5b9d59d28baf71d33474dff381f05e8229952fe4"
 metafile = true
 
 [[files]]
+file = "mods/ourdiscount.pw.toml"
+hash = "47ff7d27e0462cb6af505e31ffe717ded4bbd524d0a88e1cccfac2f8b12b3ef7"
+metafile = true
+
+[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "ff6f634392e5fefbad2b57257e99472c4d8e07ca348f50f0d01ad729b48e8e45"
 metafile = true
